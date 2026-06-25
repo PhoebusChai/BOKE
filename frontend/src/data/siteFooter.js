@@ -10,6 +10,6 @@ export const siteFooter = {
   ],
   extras: [
     { label: 'RSS', to: '/rss', external: true },
-    { label: '申请友链', to: '/about' },
+    { label: '申请友链', to: '/about#friend-link' },
   ],
 }

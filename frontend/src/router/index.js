@@ -20,6 +20,12 @@ const router = createRouter({
           meta: { title: '文章' },
         },
         {
+          path: 'posts/:id',
+          name: 'post-detail',
+          component: () => import('../views/PostDetailView.vue'),
+          meta: { title: '文章详情' },
+        },
+        {
           path: 'life',
           name: 'life',
           component: () => import('../views/LifeRecordsView.vue'),

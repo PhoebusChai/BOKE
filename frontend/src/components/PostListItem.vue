@@ -25,10 +25,11 @@ const showCoverResolved = props.showCover ?? props.variant === 'featured'
 </script>
 
 <template>
-  <article
-    class="post-item"
-    :class="`post-item--${variant}`"
-  >
+  <RouterLink :to="`/posts/${post.id}`" class="post-item-link">
+    <article
+      class="post-item"
+      :class="`post-item--${variant}`"
+    >
     <PostCover
       v-if="showCoverResolved"
       :src="post.cover"
@@ -60,4 +61,5 @@ const showCoverResolved = props.showCover ?? props.variant === 'featured'
       <PostTags :tags="post.tags" />
     </div>
   </article>
+  </RouterLink>
 </template>

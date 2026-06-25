@@ -33,4 +33,18 @@ export const lifeRecords = [
     location: '安吉',
     images: [],
   },
+  {
+    id: 5,
+    date: '2026-05-22',
+    content: '周末骑了趟龙井路，茶园里的空气带着一点潮意，回来路上买了两盒明前茶。',
+    location: '杭州 · 龙井',
+    images: [heroImage],
+  },
+  {
+    id: 6,
+    date: '2026-05-08',
+    content: '在家重看了一遍旧电影，台词很多都忘了，但配乐一响起就还是会被拽回那个夏天。',
+    location: '家里',
+    images: [],
+  },
 ]

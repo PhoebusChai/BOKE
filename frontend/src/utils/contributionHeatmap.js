@@ -17,7 +17,6 @@ export function buildHeatmapWeeks(weekCount, activityByDate = {}) {
   const today = new Date()
   today.setHours(0, 0, 0, 0)
 
-  // 最后一列为本周（周日→周六），today 落在对应星期行
   const currentWeekSunday = new Date(today)
   currentWeekSunday.setDate(currentWeekSunday.getDate() - currentWeekSunday.getDay())
 
@@ -54,7 +53,6 @@ export function buildHeatmapWeeks(weekCount, activityByDate = {}) {
 
 const MONTH_NAMES = ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月']
 
-/** 与 weeks 等长的月份标签；空间不足时不显示，避免被裁切 */
 export function buildMonthLabels(weeks, { minGapWeeks = 3, minTailWeeks = 2 } = {}) {
   const labels = new Array(weeks.length).fill('')
 
@@ -105,7 +103,6 @@ export function getTotalContributions(weeks) {
   )
 }
 
-/** 从文章 date 字段汇总发布次数，渲染时与日历格对齐 */
 export function buildActivityMapFromPosts(posts = []) {
   const map = {}
 

@@ -24,6 +24,9 @@ function updateHeaderScroll() {
 }
 
 function isActive(name) {
+  if (name === 'posts') {
+    return route.name === 'posts' || route.name === 'post-detail'
+  }
   return route.name === name
 }
 

@@ -1,6 +1,20 @@
 export const friendLinkApply = {
   label: '申请友链',
-  to: '/about',
+  to: '/about#friend-link',
+}
+
+export const friendLinkRequirements = [
+  '站点内容以原创为主，无违法或侵权内容',
+  '站点可正常访问，有稳定的更新频率',
+  '已添加本站友链后再提交申请',
+  '不接受纯采集站、广告站或空白页',
+]
+
+export const friendLinkSiteInfo = {
+  name: '落叶无痕的博客',
+  url: 'https://example.com',
+  desc: '于生活片段中拾光 · 于技术思考里留痕',
+  logo: '',
 }
 
 export const friendLinks = [
